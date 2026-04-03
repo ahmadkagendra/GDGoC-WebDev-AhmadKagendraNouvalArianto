@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    text-decoration-line: none;
+    border: none;
+}
+.menu {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to bottom, #eeeeee0c 60%, rgba(0, 0, 0, 0.842) 90%, black 100%);
+}
+header {
+    position: absolute;
+    z-index: 999;
+    width: 100%;
+    font-family: "Roboto", sans-serif;
+    color: #eeeeee;
+    transition: all 0.3s ease;
+    padding: 1rem 0;
+    text-align: center;
+}
+.center-menu {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.input-box {
+    margin: 1rem 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+input {
+    padding: 0.3rem 0.4rem;
+    max-width: 500px;
+    font-size: 14px;
+    outline: none;
+    border: 1px solid black;
+}
+
+.input-btn {
+    border: 1px solid black;
+    font-size: 14px;
+    padding: 0.3rem 1rem;
+    transition: all ease 0.3s;
+    cursor: pointer;
+}
+.input-btn:hover {
+    background: rgb(108, 108, 218);
+}
+
+.flex-box {
+    max-width: 840px;
+    margin: 0 auto;
+    height: 100vh;
+}
+
+.button {
+    font-size: 1.7rem;
+    padding: 1rem;
+    background: #EEE;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: lightblue;
+    transition: all 0.3s ease-in-out;
+}
+
+.button-box {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-container {
+    width: 100%;
+    height: 100vh;
+    background: #000;
+}
+.image-slider {
+    width: 300%;
+    height: 100vh;
+    display: flex;
+}
+main {
+    margin: 0 auto;
+    background: #EEEE;
+    overflow-x: hidden;
+}
+.image {
+    object-fit: fill;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    width: 100%;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+}
+
+
+footer {
+    background: black;
+    text-align: center;
+    color: #EEEE;
+    padding: 0 0 1rem;
+}

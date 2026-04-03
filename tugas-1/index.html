@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 1 Webdev GDGOC- Image Slider</title>
+    <!-- STYLE CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.style.css">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <!-- HEADER DOKUMEN -->
+        <header class="header-purple-theme" id="header">
+            <h1>Tugas 1 - GDGoC Webdev</h1>
+        </header>
+        <!-- MAIN CONTEN -->
+        <main>
+            <div class="image-slider">
+                <div class="menu">
+                    <div class="flex-box">
+                        <div class="button-box">
+                            <button class="button" id="prev-btn"><</button>
+                            <div class="center-menu">
+                                <h1 class="text-purple-theme" id="header-text" style="transition: all 0.3s ease;">Wellcome To Image slider website</h1>
+                                <p class="text-purple-theme" id="replace-text" style="transition: all 0.3s ease;">Masukkan Nama Pannggilan (4 - 10 Karakter)</p>
+                                <div class="input-box">
+                                    <input type="text" name="text" id="input" placeholder="Input Namamu " minlength="4" maxlength="10">
+                                    <button class="input-btn button-purple-theme" type="submit">Submit</button>
+                                </div>
+                                
+                            </div>
+                            
+                            <button class="button" id="next-btn">></button>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="image" style="background-image: url(./src/img1.jpg);"></div>
+                <div class="image" style="background-image: url(./src/img2.jpg);"></div>
+                <div class="image" style="background-image: url(./src/img3.jpg);"></div>
+
+            </div>
+            <div class="">
+
+            </div>
+        </main>
+    </div>
+    <!-- FOOTER -->
+    <footer>
+        <p>Copyright@nouvalkgndra 2026</p>
+    </footer>
+    <!-- SCRIPT JS -->
+    <script src="script.js"></script>
+</body>
+</html>

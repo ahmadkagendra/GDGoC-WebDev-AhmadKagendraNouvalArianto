@@ -1,0 +1,47 @@
+.button-purple-theme {
+    background: rgb(108, 108, 218);
+}
+
+.button-purple-theme:hover {
+    background: rgb(82, 82, 218);
+}
+
+.button-green-theme {
+    background: greenyellow;
+}
+
+.button-green-theme:hover {
+    background: rgb(116, 184, 15);
+}
+
+.button-orange-theme {
+    background: rgb(255, 248, 47);
+}
+
+.button-orange-theme:hover {
+    background: rgb(189, 184, 23);
+}
+
+.text-purple-theme { 
+    color: rgb(45, 45, 97);
+}
+
+.text-green-theme {
+    color: rgba(219, 255, 180, 0.977);
+}
+
+.text-orange-theme {
+    color: rgb(255, 223, 80);
+}
+
+.header-purple-theme {
+    background: #547792;
+}
+
+.header-green-theme {
+    background: #2F6B3F;
+}
+
+.header-orange-theme {
+    background: #9B0F06;
+}
